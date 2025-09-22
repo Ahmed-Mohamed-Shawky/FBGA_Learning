@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_PWM_RGB_smooth_func_synth/xsimk.exe -simmode gui -wdb tb_PWM_RGB_smooth_func_synth.wdb -simrunnum 0 -socket 58739
+Design successfully loaded
+Design Loading Memory Usage: 9672 KB (Peak: 9672 KB)
+Design Loading CPU Usage: 77 ms
+Simulation completed
+Simulation Memory Usage: 11112 KB (Peak: 11112 KB)
+Simulation CPU Usage: 1437 ms

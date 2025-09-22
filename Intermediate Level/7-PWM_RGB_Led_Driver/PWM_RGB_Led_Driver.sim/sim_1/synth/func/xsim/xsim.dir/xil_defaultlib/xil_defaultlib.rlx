@@ -1,0 +1,7 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_RGB_Led_Driver/PWM_RGB_Led_Driver.sim/sim_1/synth/func/xsim/tb_PWM_RGB_smooth_func_synth.v,1754825213,verilog,,,,PWM_Driver;PWM_Driver_0;PWM_Driver_1;PWM_RGB_Driver;PWM_RGB_smooth;glbl,,uvm,../../../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_RGB_Led_Driver/PWM_RGB_Led_Driver.srcs/sim_1/new/tb_PWM_RGB_Driver.sv,1754820272,systemVerilog,,,,tb_PWM_RGB_Driver,,uvm,../../../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_RGB_Led_Driver/PWM_RGB_Led_Driver.srcs/sim_1/new/tb_PWM_RGB_smooth.sv,1754811471,systemVerilog,,,,tb_PWM_RGB_smooth,,uvm,../../../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,

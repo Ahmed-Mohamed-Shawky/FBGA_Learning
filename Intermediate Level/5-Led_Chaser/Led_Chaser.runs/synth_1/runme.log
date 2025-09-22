@@ -1,0 +1,250 @@
+
+*** Running vivado
+    with args -log Led_Pattern_Selector.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Led_Pattern_Selector.tcl
+
+
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Tue Jul 29 13:59:04 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source Led_Pattern_Selector.tcl -notrace
+create_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:09 . Memory (MB): peak = 499.809 ; gain = 212.355
+Command: read_checkpoint -auto_incremental -incremental C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/utils_1/imports/synth_1/Leds_Right_Shift.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/utils_1/imports/synth_1/Leds_Right_Shift.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top Led_Pattern_Selector -part xc7s50csga324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Device 21-403] Loading part xc7s50csga324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 18296
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1171.484 ; gain = 494.699
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'Led_Pattern_Selector' [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/sources_1/new/Led_Pattern_Selector.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'Leds_Left_Shift' [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/sources_1/new/Leds_Left_Shift.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'Leds_Left_Shift' (0#1) [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/sources_1/new/Leds_Left_Shift.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'Leds_Right_Shift' [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/sources_1/new/Leds_Right_Shift.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'Leds_Right_Shift' (0#1) [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/sources_1/new/Leds_Right_Shift.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'Leds_Pairs' [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/sources_1/new/Leds_Pairs.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'Leds_Pairs' (0#1) [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/sources_1/new/Leds_Pairs.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'Leds_Ping_Pong' [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/sources_1/new/Leds_Ping_Pong.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'Leds_Ping_Pong' (0#1) [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/sources_1/new/Leds_Ping_Pong.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'Leds_Binary_Counter' [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/sources_1/new/Leds_Binary_Counter.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'Leds_Binary_Counter' (0#1) [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/sources_1/new/Leds_Binary_Counter.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'Leds_in_out_Word_Mirror' [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/sources_1/new/Leds_in_out_Word_Mirror.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'Leds_in_out_Word_Mirror' (0#1) [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/sources_1/new/Leds_in_out_Word_Mirror.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'Led_Pattern_Selector' (0#1) [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/sources_1/new/Led_Pattern_Selector.sv:23]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1277.266 ; gain = 600.480
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1277.266 ; gain = 600.480
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1277.266 ; gain = 600.480
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1277.266 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/constrs_1/new/Constraints.xdc]
+Finished Parsing XDC File [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/constrs_1/new/Constraints.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.srcs/constrs_1/new/Constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Led_Pattern_Selector_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Led_Pattern_Selector_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1348.918 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1348.918 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 1348.918 ; gain = 672.133
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s50csga324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 1348.918 ; gain = 672.133
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 1348.918 ; gain = 672.133
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:31 ; elapsed = 00:00:32 . Memory (MB): peak = 1348.918 ; gain = 672.133
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   28 Bit       Adders := 1     
+	   2 Input   25 Bit       Adders := 5     
+	   2 Input    4 Bit       Adders := 1     
++---Registers : 
+	               28 Bit    Registers := 1     
+	               25 Bit    Registers := 5     
+	                4 Bit    Registers := 7     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input    4 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 1     
+	   7 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 120 (col length:60)
+BRAMs: 150 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:38 ; elapsed = 00:00:39 . Memory (MB): peak = 1352.195 ; gain = 675.410
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:49 ; elapsed = 00:00:50 . Memory (MB): peak = 1490.562 ; gain = 813.777
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:50 ; elapsed = 00:00:51 . Memory (MB): peak = 1524.895 ; gain = 848.109
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:50 ; elapsed = 00:00:51 . Memory (MB): peak = 1524.895 ; gain = 848.109
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:58 ; elapsed = 00:01:00 . Memory (MB): peak = 1738.121 ; gain = 1061.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:58 ; elapsed = 00:01:00 . Memory (MB): peak = 1738.121 ; gain = 1061.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:58 ; elapsed = 00:01:00 . Memory (MB): peak = 1738.121 ; gain = 1061.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:58 ; elapsed = 00:01:00 . Memory (MB): peak = 1738.121 ; gain = 1061.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:58 ; elapsed = 00:01:00 . Memory (MB): peak = 1738.121 ; gain = 1061.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:58 ; elapsed = 00:01:00 . Memory (MB): peak = 1738.121 ; gain = 1061.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    37|
+|3     |LUT1   |     9|
+|4     |LUT2   |    34|
+|5     |LUT3   |   103|
+|6     |LUT4   |    63|
+|7     |LUT5   |     2|
+|8     |LUT6   |    15|
+|9     |MUXF7  |     4|
+|10    |FDCE   |   174|
+|11    |FDPE   |     9|
+|12    |IBUF   |     6|
+|13    |OBUF   |     4|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:58 ; elapsed = 00:01:00 . Memory (MB): peak = 1738.121 ; gain = 1061.336
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:41 ; elapsed = 00:00:56 . Memory (MB): peak = 1738.121 ; gain = 989.684
+Synthesis Optimization Complete : Time (s): cpu = 00:00:58 ; elapsed = 00:01:00 . Memory (MB): peak = 1738.121 ; gain = 1061.336
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 1738.121 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 41 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1738.121 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: a61842bd
+INFO: [Common 17-83] Releasing license: Synthesis
+35 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:04 ; elapsed = 00:01:08 . Memory (MB): peak = 1738.121 ; gain = 1229.438
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1738.121 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.runs/synth_1/Led_Pattern_Selector.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file Led_Pattern_Selector_utilization_synth.rpt -pb Led_Pattern_Selector_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Jul 29 14:00:28 2025...

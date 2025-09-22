@@ -1,0 +1,3 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/Seven_Segment_Display/Seven_Segment_Display.sim/sim_1/synth/func/xsim/tb_Counter_and_Binary_7_Segment_func_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Counter_and_Binary_7_Segment
+INFO: [VRFC 10-311] analyzing module glbl

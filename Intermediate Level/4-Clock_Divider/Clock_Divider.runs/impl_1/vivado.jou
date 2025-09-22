@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Jul 22 16:00:22 2025
+# Process ID         : 27392
+# Current directory  : C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Clock_Divider/Clock_Divider.runs/impl_1
+# Command line       : vivado.exe -log Clock_Divider.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source Clock_Divider.tcl -notrace
+# Log file           : C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Clock_Divider/Clock_Divider.runs/impl_1/Clock_Divider.vdi
+# Journal file       : C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Clock_Divider/Clock_Divider.runs/impl_1\vivado.jou
+# Running On         : DESKTOP-JLTBBHQ
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 19045
+# Processor Detail   : Intel(R) Xeon(R) CPU E5-1650 0 @ 3.20GHz
+# CPU Frequency      : 3192 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34284 MB
+# Swap memory        : 12988 MB
+# Total Virtual      : 47272 MB
+# Available Virtual  : 7692 MB
+#-----------------------------------------------------------
+source Clock_Divider.tcl -notrace

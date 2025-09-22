@@ -1,0 +1,89 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
+| Date         : Sun Aug 17 11:55:35 2025
+| Host         : DESKTOP-JLTBBHQ running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file Board_Example_control_sets_placed.rpt
+| Design       : Board_Example
+| Device       : xc7s50
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    11 |
+|    Minimum number of control sets                        |    11 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    38 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    11 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     6 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     5 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               0 |            0 |
+| No           | No                    | Yes                    |             211 |           63 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |              87 |           31 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+---------------------------------------------------------------+---------------------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |                         Enable Signal                         |               Set/Reset Signal              | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+---------------------------------------------------------------+---------------------------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | Led_Pattern_Selector_0/Shift_Left_Leds/Leds[3]_i_1_n_0        | Led_Pattern_Selector_0/Ping_Pong_Leds/AR[0] |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | Led_Pattern_Selector_0/Pairs_Leds/Leds[3]_i_1__1_n_0          | Led_Pattern_Selector_0/Ping_Pong_Leds/AR[0] |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | Led_Pattern_Selector_0/Ping_Pong_Leds/Leds[3]_i_1__2_n_0      | Led_Pattern_Selector_0/Ping_Pong_Leds/AR[0] |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | Led_Pattern_Selector_0/Shift_Right_Leds/Leds[3]_i_1__0_n_0    | Led_Pattern_Selector_0/Ping_Pong_Leds/AR[0] |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | Led_Pattern_Selector_0/Mirror_Leds/Leds[3]_i_1__5_n_0         | Led_Pattern_Selector_0/Ping_Pong_Leds/AR[0] |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | Led_Pattern_Selector_0/Binary_Counter_Leds/Leds[3]_i_1__3_n_0 | Led_Pattern_Selector_0/B_C_reset            |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | RGB_Led_Driver_0/RGB_PWM_R_counter[6]_i_1__0_n_0              | Led_Pattern_Selector_0/Ping_Pong_Leds/AR[0] |                8 |             21 |         2.62 |
+|  clk_IBUF_BUFG | RGB_Led_Driver_0/sel                                          | Led_Pattern_Selector_0/Ping_Pong_Leds/AR[0] |                6 |             21 |         3.50 |
+|  clk_IBUF_BUFG | RGB_Led_Driver_1/RGB_PWM_R_counter[6]_i_1_n_0                 | Led_Pattern_Selector_0/Ping_Pong_Leds/AR[0] |                9 |             21 |         2.33 |
+|  clk_IBUF_BUFG |                                                               | Led_Pattern_Selector_0/B_C_reset            |               10 |             28 |         2.80 |
+|  clk_IBUF_BUFG |                                                               | Led_Pattern_Selector_0/Ping_Pong_Leds/AR[0] |               53 |            183 |         3.45 |
++----------------+---------------------------------------------------------------+---------------------------------------------+------------------+----------------+--------------+
+
+

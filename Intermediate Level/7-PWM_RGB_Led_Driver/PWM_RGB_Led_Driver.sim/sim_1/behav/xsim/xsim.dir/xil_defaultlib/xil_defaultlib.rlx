@@ -1,0 +1,9 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_RGB_Led_Driver/PWM_RGB_Led_Driver.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,uvm,,,,,,
+C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_RGB_Led_Driver/PWM_RGB_Led_Driver.srcs/sim_1/new/tb_PWM_RGB_smooth.sv,1754811471,systemVerilog,,,,tb_PWM_RGB_smooth,,uvm,../../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_RGB_Led_Driver/PWM_RGB_Led_Driver.srcs/sources_1/new/PWM_Driver.sv,1754820537,systemVerilog,,C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_RGB_Led_Driver/PWM_RGB_Led_Driver.srcs/sources_1/new/PWM_RGB_Driver.sv,,PWM_Driver,,uvm,../../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_RGB_Led_Driver/PWM_RGB_Led_Driver.srcs/sources_1/new/PWM_RGB_Driver.sv,1754894510,systemVerilog,,C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_RGB_Led_Driver/PWM_RGB_Led_Driver.srcs/sources_1/new/PWM_RGB_smooth.sv,,PWM_RGB_Driver,,uvm,../../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_RGB_Led_Driver/PWM_RGB_Led_Driver.srcs/sources_1/new/PWM_RGB_smooth.sv,1754895762,systemVerilog,,C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_RGB_Led_Driver/PWM_RGB_Led_Driver.srcs/sim_1/new/tb_PWM_RGB_smooth.sv,,PWM_RGB_smooth,,uvm,../../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,

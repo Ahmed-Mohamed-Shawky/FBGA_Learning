@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_Leds_Binary_Counter_behav/xsimk.exe -simmode gui -wdb tb_Leds_Binary_Counter_behav.wdb -simrunnum 0 -socket 60243
+Design successfully loaded
+Design Loading Memory Usage: 8388 KB (Peak: 8388 KB)
+Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 16948 KB (Peak: 16948 KB)
+Simulation CPU Usage: 1202 ms

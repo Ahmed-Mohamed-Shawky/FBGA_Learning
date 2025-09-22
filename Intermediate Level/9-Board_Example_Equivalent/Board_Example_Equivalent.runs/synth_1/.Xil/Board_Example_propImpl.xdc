@@ -1,0 +1,41 @@
+set_property SRC_FILE_INFO {cfile:{C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/Board_Example_Equivalent/Board_Example_Equivalent.srcs/constrs_1/new/Constraints.xdc} rfile:../../../Board_Example_Equivalent.srcs/constrs_1/new/Constraints.xdc id:1} [current_design]
+set_property src_info {type:XDC file:1 line:9 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN R2    IOSTANDARD SSTL135 } [get_ports { clk }]; #IO_L12P_T1_MRCC_34 Sch=ddr3_clk[200]
+set_property src_info {type:XDC file:1 line:13 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN H14   IOSTANDARD LVCMOS33 } [get_ports { Switches[0] }]; #IO_L20N_T3_A19_15 Sch=sw[0]
+set_property src_info {type:XDC file:1 line:14 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN H18   IOSTANDARD LVCMOS33 } [get_ports { Switches[1] }]; #IO_L21P_T3_DQS_15 Sch=sw[1]
+set_property src_info {type:XDC file:1 line:15 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN G18   IOSTANDARD LVCMOS33 } [get_ports { Switches[2] }]; #IO_L21N_T3_DQS_A18_15 Sch=sw[2]
+set_property src_info {type:XDC file:1 line:16 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN M5    IOSTANDARD SSTL135 } [get_ports  { Switches[3] }]; #IO_L6N_T0_VREF_34 Sch=sw[3]
+set_property src_info {type:XDC file:1 line:23 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN J15   IOSTANDARD LVCMOS33 } [get_ports { RGB_led0[0] }]; #IO_L23N_T3_FWE_B_15 Sch=led0_r
+set_property src_info {type:XDC file:1 line:24 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN G17   IOSTANDARD LVCMOS33 } [get_ports { RGB_led0[1] }]; #IO_L14N_T2_SRCC_15 Sch=led0_g
+set_property src_info {type:XDC file:1 line:25 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN F15   IOSTANDARD LVCMOS33 } [get_ports { RGB_led0[2] }]; #IO_L13N_T2_MRCC_15 Sch=led0_b
+set_property src_info {type:XDC file:1 line:27 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN E15   IOSTANDARD LVCMOS33 } [get_ports { RGB_led1[0] }]; #IO_L15N_T2_DQS_ADV_B_15 Sch=led1_r
+set_property src_info {type:XDC file:1 line:28 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN F18   IOSTANDARD LVCMOS33 } [get_ports { RGB_led1[1] }]; #IO_L16P_T2_A28_15 Sch=led1_g
+set_property src_info {type:XDC file:1 line:29 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN E14   IOSTANDARD LVCMOS33 } [get_ports { RGB_led1[2] }]; #IO_L15P_T2_DQS_15 Sch=led1_b
+set_property src_info {type:XDC file:1 line:39 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN E18   IOSTANDARD LVCMOS33 } [get_ports { Leds[0] }]; #IO_L16N_T2_A27_15 Sch=led[2]
+set_property src_info {type:XDC file:1 line:40 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN F13   IOSTANDARD LVCMOS33 } [get_ports { Leds[1] }]; #IO_L17P_T2_A26_15 Sch=led[3]
+set_property src_info {type:XDC file:1 line:41 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN E13   IOSTANDARD LVCMOS33 } [get_ports { Leds[2] }]; #IO_L17N_T2_A25_15 Sch=led[4]
+set_property src_info {type:XDC file:1 line:42 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN H15   IOSTANDARD LVCMOS33 } [get_ports { Leds[3] }]; #IO_L18P_T2_A24_15 Sch=led[5]
+set_property src_info {type:XDC file:1 line:49 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN G15   IOSTANDARD LVCMOS33 } [get_ports { Buttons[0] }]; #IO_L18N_T2_A23_15 Sch=btn[0]
+set_property src_info {type:XDC file:1 line:50 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN K16   IOSTANDARD LVCMOS33 } [get_ports { Buttons[1] }]; #IO_L19P_T3_A22_15 Sch=btn[1]
+set_property src_info {type:XDC file:1 line:51 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN J16   IOSTANDARD LVCMOS33 } [get_ports { Buttons[2] }]; #IO_L19N_T3_A21_VREF_15 Sch=btn[2]
+set_property src_info {type:XDC file:1 line:52 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN H13   IOSTANDARD LVCMOS33 } [get_ports { Buttons[3] }]; #IO_L20P_T3_A20_15 Sch=btn[3]
+set_property src_info {type:XDC file:1 line:195 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN C18   IOSTANDARD LVCMOS33 } [get_ports { reset }]; #IO_L11N_T1_SRCC_15

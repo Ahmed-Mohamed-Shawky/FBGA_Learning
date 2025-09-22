@@ -1,0 +1,5 @@
+Time resolution is 1 ps
+clk_out_2: 1
+clk_out_4: 0
+clk_out_8: 0
+clk_out_16: 1

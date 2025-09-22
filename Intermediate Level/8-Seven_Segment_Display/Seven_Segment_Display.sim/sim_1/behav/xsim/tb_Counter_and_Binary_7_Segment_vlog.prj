@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" \
+"../../../../Seven_Segment_Display.srcs/sources_1/new/Counter_and_Binary_7_Segment.sv" \
+"../../../../Seven_Segment_Display.srcs/sources_1/new/Seven_Segment_Driver.sv" \
+"../../../../Seven_Segment_Display.srcs/sim_1/new/tb_Counter_and_Binary_7_Segment.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

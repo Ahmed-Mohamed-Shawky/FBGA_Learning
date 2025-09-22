@@ -1,0 +1,9 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_LED_Brightness_Control/PWM_LED_Brightness_Control.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,uvm,,,,,,
+C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_LED_Brightness_Control/PWM_LED_Brightness_Control.srcs/sim_1/new/tb_PWM_Driver.sv,1754297264,systemVerilog,,,,tb_PWM_Driver,,uvm,../../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_LED_Brightness_Control/PWM_LED_Brightness_Control.srcs/sim_1/new/tb_PWM_Driver_V2.sv,1754375556,systemVerilog,,,,tb_PWM_Driver_V2,,uvm,../../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_LED_Brightness_Control/PWM_LED_Brightness_Control.srcs/sources_1/new/PWM_Driver.sv,1754307229,systemVerilog,,C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_LED_Brightness_Control/PWM_LED_Brightness_Control.srcs/sim_1/new/tb_PWM_Driver.sv,,PWM_Driver,,uvm,../../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_LED_Brightness_Control/PWM_LED_Brightness_Control.srcs/sources_1/new/PWM_Driver_V2.sv,1754316588,systemVerilog,,C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_LED_Brightness_Control/PWM_LED_Brightness_Control.srcs/sim_1/new/tb_PWM_Driver_V2.sv,,PWM_Driver_V2,,uvm,../../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,

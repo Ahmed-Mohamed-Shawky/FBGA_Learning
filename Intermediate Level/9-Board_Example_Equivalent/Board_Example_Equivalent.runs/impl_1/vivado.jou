@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Sun Aug 17 11:54:49 2025
+# Process ID         : 15880
+# Current directory  : C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/Board_Example_Equivalent/Board_Example_Equivalent.runs/impl_1
+# Command line       : vivado.exe -log Board_Example.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source Board_Example.tcl -notrace
+# Log file           : C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/Board_Example_Equivalent/Board_Example_Equivalent.runs/impl_1/Board_Example.vdi
+# Journal file       : C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/Board_Example_Equivalent/Board_Example_Equivalent.runs/impl_1\vivado.jou
+# Running On         : DESKTOP-JLTBBHQ
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 19045
+# Processor Detail   : Intel(R) Xeon(R) CPU E5-1650 0 @ 3.20GHz
+# CPU Frequency      : 3192 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34284 MB
+# Swap memory        : 6174 MB
+# Total Virtual      : 40458 MB
+# Available Virtual  : 18211 MB
+#-----------------------------------------------------------
+source Board_Example.tcl -notrace

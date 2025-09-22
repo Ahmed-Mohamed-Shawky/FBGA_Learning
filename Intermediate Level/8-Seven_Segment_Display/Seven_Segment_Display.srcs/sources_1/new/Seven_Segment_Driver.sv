@@ -1,0 +1,51 @@
+`timescale 1ns / 1ps
+//////////////////////////////////////////////////////////////////////////////////
+// Company: 
+// Engineer: 
+// 
+// Create Date: 08/12/2025 10:11:41 AM
+// Design Name: 
+// Module Name: Seven_Segment_Driver
+// Project Name: 
+// Target Devices: 
+// Tool Versions: 
+// Description: 
+// 
+// Dependencies: 
+// 
+// Revision:
+// Revision 0.01 - File Created
+// Additional Comments:
+// 
+//////////////////////////////////////////////////////////////////////////////////
+
+
+module Seven_Segment_Driver(
+    input logic [3:0] Number,
+    output logic [6:0] Segments
+    );
+
+    always_comb begin
+        case (Number)//            abcdefg
+            4'b0000: Segments = 7'b0000001; // 0
+            4'b0001: Segments = 7'b1001111; // 1
+            4'b0010: Segments = 7'b0010010; // 2
+            4'b0011: Segments = 7'b0000110; // 3
+            4'b0100: Segments = 7'b1001100; // 4
+            4'b0101: Segments = 7'b0100100; // 5
+            4'b0110: Segments = 7'b0100000; // 6
+            4'b0111: Segments = 7'b0001111; // 7
+            4'b1000: Segments = 7'b0000000; // 8
+            4'b1001: Segments = 7'b0000100; // 9
+            4'b1010: Segments = 7'b0001000; // A
+            4'b1011: Segments = 7'b1100000; // B
+            4'b1100: Segments = 7'b0110001; // C
+            4'b1101: Segments = 7'b1000010; // D
+            4'b1110: Segments = 7'b0110000; // E
+            4'b1111: Segments = 7'b0111000; // F
+            default: Segments = 7'b1111111; // Off or invalid input
+        endcase
+        
+    end
+
+endmodule

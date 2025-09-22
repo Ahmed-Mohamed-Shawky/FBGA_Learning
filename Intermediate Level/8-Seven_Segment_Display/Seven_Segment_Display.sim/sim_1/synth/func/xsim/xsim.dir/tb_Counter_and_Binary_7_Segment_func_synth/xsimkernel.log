@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_Counter_and_Binary_7_Segment_func_synth/xsimk.exe -simmode gui -wdb tb_Counter_and_Binary_7_Segment_func_synth.wdb -simrunnum 0 -socket 52183
+Design successfully loaded
+Design Loading Memory Usage: 8080 KB (Peak: 8080 KB)
+Design Loading CPU Usage: 77 ms
+Simulation completed
+Simulation Memory Usage: 9176 KB (Peak: 9176 KB)
+Simulation CPU Usage: 139 ms

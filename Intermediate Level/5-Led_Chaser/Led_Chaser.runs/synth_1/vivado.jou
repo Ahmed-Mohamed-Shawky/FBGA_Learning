@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Jul 29 13:59:04 2025
+# Process ID         : 33424
+# Current directory  : C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.runs/synth_1
+# Command line       : vivado.exe -log Led_Pattern_Selector.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Led_Pattern_Selector.tcl
+# Log file           : C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.runs/synth_1/Led_Pattern_Selector.vds
+# Journal file       : C:/Users/Bedo/Desktop/Vivado_Projects/FBGA_Learning/Led_Chaser/Led_Chaser.runs/synth_1\vivado.jou
+# Running On         : DESKTOP-JLTBBHQ
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 19045
+# Processor Detail   : Intel(R) Xeon(R) CPU E5-1650 0 @ 3.20GHz
+# CPU Frequency      : 3192 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34284 MB
+# Swap memory        : 18384 MB
+# Total Virtual      : 52668 MB
+# Available Virtual  : 9279 MB
+#-----------------------------------------------------------
+source Led_Pattern_Selector.tcl -notrace

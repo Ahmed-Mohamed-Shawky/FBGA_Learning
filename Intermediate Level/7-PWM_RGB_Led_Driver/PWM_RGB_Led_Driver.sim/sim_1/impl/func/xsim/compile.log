@@ -1,0 +1,5 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ahmed shawky/Desktop/Vivado_Projects/FBGA_Learning/PWM_RGB_Led_Driver/PWM_RGB_Led_Driver.sim/sim_1/impl/func/xsim/tb_PWM_RGB_smooth_func_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PWM_Driver
+INFO: [VRFC 10-311] analyzing module PWM_Driver_0
+INFO: [VRFC 10-311] analyzing module PWM_RGB_Driver
+INFO: [VRFC 10-311] analyzing module glbl

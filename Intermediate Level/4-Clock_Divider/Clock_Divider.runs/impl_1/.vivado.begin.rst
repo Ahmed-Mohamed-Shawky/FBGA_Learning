@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Bedo" Host="DESKTOP-JLTBBHQ" Pid="9984" HostCore="12" HostMemory="034284429312">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Bedo" Host="DESKTOP-JLTBBHQ" Pid="28128" HostCore="12" HostMemory="034284429312">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Bedo" Host="DESKTOP-JLTBBHQ" Pid="33568" HostCore="12" HostMemory="034284429312">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Bedo" Host="DESKTOP-JLTBBHQ" Pid="34184" HostCore="12" HostMemory="034284429312">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Bedo" Host="DESKTOP-JLTBBHQ" Pid="34740" HostCore="12" HostMemory="034284429312">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Bedo" Host="DESKTOP-JLTBBHQ" Pid="25700" HostCore="12" HostMemory="034284429312">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Bedo" Host="DESKTOP-JLTBBHQ" Pid="33828" HostCore="12" HostMemory="034284429312">
+    </Process>
+</ProcessHandle>

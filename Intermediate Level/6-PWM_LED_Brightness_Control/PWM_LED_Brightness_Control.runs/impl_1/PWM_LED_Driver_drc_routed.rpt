@@ -1,0 +1,46 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
+| Date         : Tue Aug  5 12:35:42 2025
+| Host         : DESKTOP-JLTBBHQ running 64-bit major release  (build 9200)
+| Command      : report_drc -file PWM_LED_Driver_drc_routed.rpt -pb PWM_LED_Driver_drc_routed.pb -rpx PWM_LED_Driver_drc_routed.rpx
+| Design       : PWM_LED_Driver
+| Device       : xc7s50csga324-1
+| Speed File   : -1
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 2
++--------+----------+------------------+--------+
+| Rule   | Severity | Description      | Checks |
++--------+----------+------------------+--------+
+| DPIP-1 | Warning  | Input pipelining | 2      |
++--------+----------+------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+DPIP-1#1 Warning
+Input pipelining  
+DSP pwm_driver/PWM_out1 input pwm_driver/PWM_out1/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#2 Warning
+Input pipelining  
+DSP pwm_driver/PWM_out1__0 input pwm_driver/PWM_out1__0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+
