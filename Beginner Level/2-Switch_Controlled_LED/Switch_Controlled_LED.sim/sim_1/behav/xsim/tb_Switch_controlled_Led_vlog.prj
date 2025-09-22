@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" \
+"../../../../Switch_Controlled_LED.srcs/sources_1/new/Switch_Controlled_Led.sv" \
+"../../../../Switch_Controlled_LED.srcs/sim_1/new/tb_Switch_controlled_Led.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

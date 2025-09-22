@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7s50csga324-1" LaunchTime="1752661358">
+  <File Type="ROUTE-BLACKBOX-DCP" Name="Switch_Controlled_Led_routed_bb.dcp"/>
+  <File Type="OPT-UTIL" Name="Switch_Controlled_Led_utilization_opted.rpt"/>
+  <File Type="ROUTE-PWR" Name="Switch_Controlled_Led_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="Switch_Controlled_Led.tcl"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="Switch_Controlled_Led_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="Switch_Controlled_Led_timing_summary_init.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="Switch_Controlled_Led_power_summary_routed.pb"/>
+  <File Type="OPT-RQA-PB" Name="Switch_Controlled_Led_rqa_opted.pb"/>
+  <File Type="REPORTS-TCL" Name="Switch_Controlled_Led_reports.tcl"/>
+  <File Type="ROUTE-TIMING-PB" Name="Switch_Controlled_Led_timing_summary_routed.pb"/>
+  <File Type="OPT-UTIL-PB" Name="Switch_Controlled_Led_utilization_opted.pb"/>
+  <File Type="OPT-DCP" Name="Switch_Controlled_Led_opt.dcp"/>
+  <File Type="OPT-DRC" Name="Switch_Controlled_Led_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="Switch_Controlled_Led.hwdef"/>
+  <File Type="OPT-TIMING" Name="Switch_Controlled_Led_timing_summary_opted.rpt"/>
+  <File Type="PWROPT-DCP" Name="Switch_Controlled_Led_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="Switch_Controlled_Led_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="Switch_Controlled_Led_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="Switch_Controlled_Led_placed.dcp"/>
+  <File Type="PLACE-IO" Name="Switch_Controlled_Led_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="Switch_Controlled_Led_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="Switch_Controlled_Led_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="Switch_Controlled_Led_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="Switch_Controlled_Led_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="Switch_Controlled_Led_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="Switch_Controlled_Led_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BIN" Name="Switch_Controlled_Led.bin"/>
+  <File Type="PLACE-TIMING" Name="Switch_Controlled_Led_timing_summary_placed.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="Switch_Controlled_Led_power_routed.rpx"/>
+  <File Type="PLACE-RQA-PB" Name="Switch_Controlled_Led_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="Switch_Controlled_Led_postplace_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="Switch_Controlled_Led_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="Switch_Controlled_Led_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="Switch_Controlled_Led_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-TIMING" Name="Switch_Controlled_Led_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-UTIL" Name="Switch_Controlled_Led_utilization_routed.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="Switch_Controlled_Led_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="Switch_Controlled_Led_routed.dcp"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="Switch_Controlled_Led_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="Switch_Controlled_Led_utilization_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="Switch_Controlled_Led_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="Switch_Controlled_Led_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="Switch_Controlled_Led_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="Switch_Controlled_Led_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="Switch_Controlled_Led_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="Switch_Controlled_Led_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-RQS-PB" Name="Switch_Controlled_Led_rqs_routed.pb"/>
+  <File Type="ROUTE-STATUS" Name="Switch_Controlled_Led_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="Switch_Controlled_Led_route_status.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="Switch_Controlled_Led_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="Switch_Controlled_Led_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="Switch_Controlled_Led_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="Switch_Controlled_Led_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="Switch_Controlled_Led_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="Switch_Controlled_Led_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="Switch_Controlled_Led_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="Switch_Controlled_Led_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="Switch_Controlled_Led_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="Switch_Controlled_Led_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="Switch_Controlled_Led_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="Switch_Controlled_Led_bus_skew_postroute_physopted.rpt"/>
+  <File Type="BG-BIT" Name="Switch_Controlled_Led.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="Switch_Controlled_Led_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="Switch_Controlled_Led_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BITSTR-MSK" Name="Switch_Controlled_Led.msk"/>
+  <File Type="BITSTR-RBT" Name="Switch_Controlled_Led.rbt"/>
+  <File Type="BITSTR-NKY" Name="Switch_Controlled_Led.nky"/>
+  <File Type="BITSTR-BMM" Name="Switch_Controlled_Led_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="Switch_Controlled_Led.mmi"/>
+  <File Type="PDI-FILE" Name="Switch_Controlled_Led.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="Switch_Controlled_Led_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="Switch_Controlled_Led_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="Switch_Controlled_Led.rcfi"/>
+  <File Type="CFI_FILE" Name="Switch_Controlled_Led.cfi"/>
+  <File Type="RNPI_FILE" Name="Switch_Controlled_Led.rnpi"/>
+  <File Type="RCDO-FILE" Name="Switch_Controlled_Led.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="Switch_Controlled_Led_markers.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="Switch_Controlled_Led_markers.rcdo"/>
+  <File Type="BOOT_RNPI_FILE" Name="Switch_Controlled_Led_boot.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="Switch_Controlled_Led_boot_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="Switch_Controlled_Led_pld.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="Switch_Controlled_Led_pld_markers.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="Switch_Controlled_Led_pld_mask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="Switch_Controlled_Led_pld_shutdown.rnpi"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="Switch_Controlled_Led_pld_unmask.rnpi"/>
+  <File Type="PL-RCDO-FILE" Name="Switch_Controlled_Led_pld.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="Switch_Controlled_Led_pld_clear.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="Switch_Controlled_Led_pld_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="Switch_Controlled_Led_pld_mask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="Switch_Controlled_Led_pld_unmask_markers.rcdo"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="Switch_Controlled_Led_pld_unmask.rcdo"/>
+  <File Type="NPI_FILE" Name="Switch_Controlled_Led.npi"/>
+  <File Type="RBD_FILE" Name="Switch_Controlled_Led.rbd"/>
+  <File Type="MMI-FILE" Name="Switch_Controlled_Led.mmi"/>
+  <File Type="BIF-FILE" Name="Switch_Controlled_Led.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="Switch_Controlled_Led_boot.bif"/>
+  <File Type="PL-BIF-FILE" Name="Switch_Controlled_Led_pld.bif"/>
+  <File Type="LTX-FILE" Name="Switch_Controlled_Led.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="Switch_Controlled_Led_boot.ltx"/>
+  <File Type="PL-LTX-FILE" Name="Switch_Controlled_Led_pld.ltx"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="Switch_Controlled_Led.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="Switch_Controlled_Led.sysdef"/>
+  <File Type="BG-BGN" Name="Switch_Controlled_Led.bgn"/>
+  <File Type="BG-DRC" Name="Switch_Controlled_Led.drc"/>
+  <File Type="RDI-RDI" Name="Switch_Controlled_Led.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="Switch_Controlled_Led_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="Switch_Controlled_Led_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/Switch_Controlled_Led.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="Switch_Controlled_Led"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/Constraints.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

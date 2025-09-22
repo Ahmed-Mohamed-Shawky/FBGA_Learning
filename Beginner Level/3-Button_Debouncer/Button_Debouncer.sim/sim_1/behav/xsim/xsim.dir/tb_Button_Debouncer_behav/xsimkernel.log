@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_Button_Debouncer_behav/xsimk.exe -simmode gui -wdb tb_Button_Debouncer_behav.wdb -simrunnum 0 -socket 54295
+Design successfully loaded
+Design Loading Memory Usage: 8392 KB (Peak: 8392 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 9544 KB (Peak: 9544 KB)
+Simulation CPU Usage: 140 ms
